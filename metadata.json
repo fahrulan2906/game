@@ -1,0 +1,6 @@
+{
+  "name": "KelasLima",
+  "description": "Aplikasi kuis interaktif, game papan tulis IFP, dan kirim latihan untuk guru dan siswa SD Kelas 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
